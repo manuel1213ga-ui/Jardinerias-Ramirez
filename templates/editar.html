@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Editar Producto</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="login-box">
+
+    <h1>✏️ Editar Producto</h1>
+
+    <form action="/editar/{{ p[0] }}" method="POST">
+
+        <input type="text" name="nombre" value="{{ p[1] }}" required>
+
+        <input type="number" step="0.01" name="precio" value="{{ p[2] }}" required>
+
+        <input type="text" name="descripcion" value="{{ p[3] }}" required>
+
+        <input type="text" name="categoria" value="{{ p[4] }}" required>
+
+        <input type="text" name="imagen" value="{{ p[5] }}" required>
+
+        <input type="number" name="stock" value="{{ p[6] }}" required>
+
+        <button type="submit">
+            Actualizar Producto
+        </button>
+
+    </form>
+
+</div>
+
+</body>
+</html>
